@@ -1,6 +1,6 @@
 import express from "express";
-import { Templora } from "@templora/core";
-import { previewData } from "@templora/templates";
+import { Templora } from "@arunraj.today/templora-core";
+import { previewData } from "@arunraj.today/templora-templates";
 const app = express(),
   studio = new Templora();
 app.get("/preview/:id", async (req, res) => {

@@ -3,7 +3,7 @@ import {
   type Design,
   type Palette,
   type Leaf,
-} from "@templora/core/design";
+} from "@arunraj.today/templora-core/design";
 import { presets } from "../../lib/catalog";
 
 // Scale the editable blocks with the card's container. No iframe, network or MJML work per tile.

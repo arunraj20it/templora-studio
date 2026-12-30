@@ -29,7 +29,7 @@ import {
   PanelTop,
 } from "lucide-react";
 import { uid, type Block } from "../../lib/catalog";
-import type { NodeBlock } from "@templora/core/design";
+import type { NodeBlock } from "@arunraj.today/templora-core/design";
 function item(name: string, icon: typeof Text, content: Block | number) {
   return {
     name,

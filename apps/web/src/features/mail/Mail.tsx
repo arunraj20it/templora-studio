@@ -11,7 +11,7 @@ import { B, Modal } from "../../components/ui";
 import { mailPath, mailRequest, type MailRequest } from "../../services/mail";
 import { desktop } from "../../services/desktop";
 import { render } from "../preview/Preview";
-import type { Design, Palette } from "@templora/core/design";
+import type { Design, Palette } from "@arunraj.today/templora-core/design";
 
 const fresh: Profile = {
   provider: "gmail",

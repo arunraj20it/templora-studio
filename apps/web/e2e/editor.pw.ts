@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
-import { renderTemplate } from "@templora/core";
-import { themes } from "@templora/themes";
+import { renderTemplate } from "@arunraj.today/templora-core";
+import { themes } from "@arunraj.today/templora-themes";
 import { test, expect } from "@playwright/test";
 test("edit, save and reload a custom OTP copy", async ({ page }) => {
   await page.goto("/");

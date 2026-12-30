@@ -5,10 +5,10 @@ import {
   paletteSchema,
   type Design,
   type Palette,
-} from "@templora/core/design";
+} from "@arunraj.today/templora-core/design";
 import { desktop, saveNative } from "./desktop";
-import { templates } from "@templora/templates";
-import { templateSchema, themeSchema } from "@templora/core/schema";
+import { templates } from "@arunraj.today/templora-templates";
+import { templateSchema, themeSchema } from "@arunraj.today/templora-core/schema";
 export async function readJson(file: File, theme = false) {
   if (
     !file.name.toLowerCase().endsWith(".json") ||

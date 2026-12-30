@@ -10,7 +10,10 @@ export const packages = ["themes", "templates", "core", "nodemailer"].map(
       version: manifest.version,
       file: resolve(
         "artifacts",
-        "templora-" + name + "-" + manifest.version + ".tgz",
+        manifest.name.slice(1).replace("/", "-") +
+          "-" +
+          manifest.version +
+          ".tgz",
       ),
     };
   },

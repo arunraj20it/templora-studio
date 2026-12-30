@@ -1,11 +1,11 @@
 import { it, expect } from "vitest";
-import { templates, artDirection } from "@templora/templates";
-import { themes } from "@templora/themes";
+import { templates, artDirection } from "@arunraj.today/templora-templates";
+import { themes } from "@arunraj.today/templora-themes";
 import {
   upgradeTemplate,
   upgradeTheme,
   resolveStyle,
-} from "@templora/core/design";
+} from "@arunraj.today/templora-core/design";
 import { inspect } from "../apps/web/src/services/checks";
 
 it("keeps a distinct layout and theme pair for every design", () => {

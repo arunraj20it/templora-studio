@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { themes } from "@templora/themes";
+import { themes } from "@arunraj.today/templora-themes";
 test("pointer drag from library and reorder, undo and reload", async ({
   page,
 }) => {

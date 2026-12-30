@@ -1,5 +1,7 @@
 # Templora Studio implementation report
 
+> Historical development snapshot. See the [release guide](release.md) for the current package names, renderer and verification status.
+
 ## 1. Completed features
 
 | Phase | Implementation | Evidence |
@@ -57,7 +59,7 @@ Tauri 2 configuration passed local JSON schema validation and Cargo.toml parsed.
 
 ## 10. Security findings
 
-[All 13 production advisories](security-audit.md) remain open, including three high and ten moderate. The release gate blocks high findings. A limited source scan found no matching common token or private key patterns. This does not certify the absence of secrets. Saved provider keys are encrypted and unlocked by the browser profile. Use a trusted client and keep sensitive data out of prompts and exports.
+The original production advisory findings were superseded by the [MRML migration](security-audit.md). The release gate blocks high findings. A limited source scan found no matching common token or private key patterns. This does not certify the absence of secrets. Saved provider keys are encrypted and unlocked by the browser profile. Use a trusted client and keep sensitive data out of prompts and exports.
 
 ## 11. Automated results
 

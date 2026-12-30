@@ -1,5 +1,10 @@
 # Production dependency review
 
+Version 0.1.0 uses MRML 2.0.0 to compile MJML in Node.js and the browser worker. The production audit returned no known vulnerabilities after removing the previous compiler, browser minifier and Cheerio dependency paths. Recheck with `pnpm audit --prod` before publication. Registry audits do not cover all code embedded in WebAssembly. Review the renderer separately when upgrading.
+
+## Previous compiler findings
+
+
 The production audit found **3 high and 10 moderate** advisories before and after aligning the web app with Cheerio 1.2.0. All rows are transitive production dependencies. Paths show a representative route per affected version. CLI paths ship with MJML even though the editor does not invoke the CLI. A dependency match alone does not establish exploitability.
 
 | Advisory | Severity | Installed version and path | Patched range | Usage |
@@ -18,8 +23,8 @@ The production audit found **3 high and 10 moderate** advisories before and afte
 | [domutils: Comparing the positions of deeply nested nodes takes quadratic time](https://github.com/advisories/GHSA-pvqx-4ghw-x6gp) | moderate | 3.2.2 via apps/web → cheerio → cheerio-select → css-select → domutils<br>2.8.0 via packages/core → mjml → mjml-cli → mjml-core → htmlnano → posthtml → posthtml-parser → htmlparser2 → domutils | >=4.0.3 | HTML or selector processing |
 | [domutils: Nested feed items multiply media objects in getFeed()](https://github.com/advisories/GHSA-67qx-9g9r-35qr) | high | 3.2.2 via apps/web → cheerio → cheerio-select → css-select → domutils<br>2.8.0 via packages/core → mjml → mjml-cli → mjml-core → htmlnano → posthtml → posthtml-parser → htmlparser2 → domutils | >=4.0.3 | HTML or selector processing |
 
-## Release decision
+## Historical release decision for MJML 5.4.1
 
-Keep publication blocked. The reviewed MJML and mjml-browser 5.4.1 dependency trees include CLI tooling and HTML processing. Cheerio 1.2.0 still requires parse5 7 and domutils 3. Older HTML optimization paths also pull domutils 2 and css-what 6. Selector parsing remains relevant even with minification disabled. The htmlnano cssnano 7/8 peer warning is separate.
+The previous release was blocked. The reviewed MJML and mjml-browser 5.4.1 dependency trees include CLI tooling and HTML processing. Cheerio 1.2.0 still requires parse5 7 and domutils 3. Older HTML optimization paths also pull domutils 2 and css-what 6. Selector parsing remains relevant even with minification disabled. The htmlnano cssnano 7/8 peer warning is separate.
 
 The patched ranges require major upgrades outside current parent constraints. Avoid overriding those ranges across the workspace. Track compatible releases of MJML, Cheerio and their selector and HTML dependencies, consider separating unused CLI dependencies upstream, then regenerate the lockfile. Repeat `pnpm audit --prod --json`, inspect all paths, rerun packaging, browser and consumer tests, and compare rendered email fixtures before accepting a change. Keep untrusted projects out of production processing until reviewed. Rust dependencies still require their own review after generating a native lockfile.

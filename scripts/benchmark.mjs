@@ -1,5 +1,5 @@
-import { Templora } from "@templora/core";
-import { previewData, templates } from "@templora/templates";
+import { Templora } from "@arunraj.today/templora-core";
+import { previewData, templates } from "@arunraj.today/templora-templates";
 const studio = new Templora();
 const cases = templates.map(({ id }) => [id, previewData(id)]);
 const durations = [];

@@ -47,7 +47,7 @@ Use Check design to review structural errors, variable references, images, butto
 
 - Template JSON retains dynamic variables. Supply its matching theme and actual values to the SDK. Rendered HTML and plain text contain current preview values.
 - Copy HTML source produces markup. Copy formatted content requests HTML and text clipboard flavors in supported secure contexts. Paste behavior varies across Gmail and Outlook. Use the standalone HTML download when markup fidelity matters.
-- Download the Node.js example beside the matching editable project. Keep the filenames unchanged. Run the .mjs file with the matching local @templora/core build and Nodemailer installed. It builds offline MIME. Use buildEmail(data) with real values or registerPreview(app) for an Express preview.
+- Download the Node.js example beside the matching editable project. Keep the filenames unchanged. Run the .mjs file with the matching local @arunraj.today/templora-core build and Nodemailer installed. It builds offline MIME. Use buildEmail(data) with real values or registerPreview(app) for an Express preview.
 - Download the Python example beside the matching HTML and text downloads. Run the .py file with Python 3 to create a local .eml. The optional Flask and Django preview functions require those frameworks. SMTP delivery requires explicit configuration and a separate call. Keep credentials outside the project.
 
 ## Send a test from Studio

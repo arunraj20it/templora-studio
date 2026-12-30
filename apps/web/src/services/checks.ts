@@ -3,8 +3,8 @@ import {
   resolveStyle,
   paletteSchema,
   type Palette,
-} from "@templora/core/design";
-import { url } from "@templora/core/schema";
+} from "@arunraj.today/templora-core/design";
+import { url } from "@arunraj.today/templora-core/schema";
 import type { Draft } from "../lib/catalog";
 import { all } from "../stores/editor";
 function luminance(hex: string) {
@@ -82,7 +82,7 @@ export function inspect(
 }
 export function contrast(
   type: string,
-  s: import("@templora/core/design").Style,
+  s: import("@arunraj.today/templora-core/design").Style,
   p: Palette,
 ) {
   const card = type === "otp" || type === "card";

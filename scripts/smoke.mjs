@@ -29,11 +29,11 @@ writeFileSync(
 );
 writeFileSync(
   join(cwd, "consumer.ts"),
-  `import {Templora} from '@templora/core'
-import {templateSchema} from '@templora/core/schema'
-import {templates,previewData} from '@templora/templates'
-import {themes} from '@templora/themes'
-import {createTemploraTransport} from '@templora/nodemailer'
+  `import {Templora} from '@arunraj.today/templora-core'
+import {templateSchema} from '@arunraj.today/templora-core/schema'
+import {templates,previewData} from '@arunraj.today/templora-templates'
+import {themes} from '@arunraj.today/templora-themes'
+import {createTemploraTransport} from '@arunraj.today/templora-nodemailer'
 import nodemailer from 'nodemailer'
 const id=templateSchema.parse(templates[0]).id
 const transporter=nodemailer.createTransport({streamTransport:true,buffer:true})

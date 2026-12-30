@@ -3,7 +3,7 @@ import { useLiveQuery } from "dexie-react-hooks";
 import { Import } from "../templates/Transfer";
 import { json } from "../../services/files";
 import { Plus, Download, Copy, Trash2, PenLine } from "lucide-react";
-import { paletteSchema, type Palette } from "@templora/core/design";
+import { paletteSchema, type Palette } from "@arunraj.today/templora-core/design";
 import { db } from "../../services/db";
 import { uid, presets, builtins } from "../../lib/catalog";
 import { B, Icon, Modal, fail } from "../../components/ui";

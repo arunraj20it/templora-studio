@@ -1,7 +1,7 @@
 import { expect, it } from "vitest";
 import { parseProject, project, serialize } from "./project";
 import { builtins, presets } from "../lib/catalog";
-import { templates } from "@templora/templates";
+import { templates } from "@arunraj.today/templora-templates";
 it("preserves design, variables and a custom theme without local links", async () => {
   const doc = builtins[0]!,
     theme = { ...presets[0]!, name: "New theme" };

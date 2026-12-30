@@ -44,7 +44,7 @@ it("preserves structure and restricts scope", () => {
   expect(() => propose({ remove: [id] }, d, p, "")).toThrow();
 });
 import { example, guide, editGuide } from "./prompts";
-import { designSchema } from "@templora/core/design";
+import { designSchema } from "@arunraj.today/templora-core/design";
 import { ask } from "./generation";
 import { keys, identity, initial } from "./providers";
 import { vi } from "vitest";

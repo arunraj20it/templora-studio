@@ -37,7 +37,7 @@ it("edits heading and button fields and resets an override", () => {
   expect(get().draft!.doc.blocks.at(-1)?.style).toBeUndefined();
 });
 import { restyle } from "./looks";
-import { designSchema, type Design } from "@templora/core/design";
+import { designSchema, type Design } from "@arunraj.today/templora-core/design";
 it("keeps every catalog design valid with the same leaf IDs and content across six looks", () => {
   const content = (doc: Design) =>
     doc.blocks

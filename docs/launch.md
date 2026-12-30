@@ -26,4 +26,4 @@ Use the [1280 × 640 social preview](brand/social.png) in the repository social 
 >
 > Which email client or workflow should we test next? Reproducible rendering reports and new template contributions are welcome.
 
-Link to the repository and the most relevant guide page when posting. Use [contributing instructions](../CONTRIBUTING.md) for code changes and the [security policy](../SECURITY.md) for private reports. Confirm npm scope ownership before adding package install badges or announcing registry availability.
+Link to the repository and the most relevant guide page when posting. Use [contributing instructions](../CONTRIBUTING.md) for code changes and the [security policy](../SECURITY.md) for private reports. Verify the published versions and clean installation before announcing each release.

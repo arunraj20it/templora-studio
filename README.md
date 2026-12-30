@@ -47,10 +47,24 @@ See the [advanced guide](docs/advanced.md) for AI providers, local Ollama timeou
 
 ## Render an email in Node.js
 
-Run `pnpm example` from this workspace to generate an offline HTML gallery in `artifacts/preview/index.html` and a sample MIME message in `artifacts/preview/otp.eml`. No email is sent. The example below uses the built workspace packages. Public npm availability is unconfirmed.
+Install the [Node.js SDK](https://www.npmjs.com/package/@arunraj.today/templora-core) to render emails in your application. The visual editor runs from this repository.
+
+```sh
+npm install @arunraj.today/templora-core
+```
+
+For SMTP delivery install the [Nodemailer adapter](https://www.npmjs.com/package/@arunraj.today/templora-nodemailer) and its peer dependency.
+
+```sh
+npm install @arunraj.today/templora-nodemailer nodemailer@11
+```
+
+The SDK includes the [template catalog](https://www.npmjs.com/package/@arunraj.today/templora-templates) and [themes](https://www.npmjs.com/package/@arunraj.today/templora-themes). Install those packages directly if you import their data.
+
+Run `pnpm example` from this workspace to generate an offline HTML gallery in `artifacts/preview/index.html` and a sample MIME message in `artifacts/preview/otp.eml`. No email is sent.
 
 ```js
-import { Templora } from "@templora/core";
+import { Templora } from "@arunraj.today/templora-core";
 const studio = new Templora();
 const { subject, html, text } = await studio.render(
   "otp-verification",
@@ -71,7 +85,7 @@ Name is optional and defaults to “there”. Expiry defaults to 5 minutes for O
 
 ## Examples and packages
 
-- [Core](packages/core/README.md) validates version 1 JSON and renders MJML with text alternatives.
+- [Core](packages/core/README.md) validates JSON templates and renders MJML through MRML with plain-text alternatives.
 - [Themes](packages/themes/README.md) includes 18 palettes with customizable brand colors and typography.
 - [Templates](packages/templates/README.md) provides designs and preview data.
 - [Nodemailer](packages/nodemailer/README.md) wraps your transport with typed helpers.

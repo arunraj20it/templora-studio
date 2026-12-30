@@ -1,5 +1,5 @@
 import type { Transporter } from "nodemailer";
-import { Templora, type Data } from "@templora/core";
+import { Templora, type Data } from "@arunraj.today/templora-core";
 export interface Message {
   from: string;
   to: string;

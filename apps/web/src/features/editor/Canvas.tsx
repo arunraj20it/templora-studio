@@ -1,5 +1,5 @@
 import { useEditor, set, duplicate, move, remove } from "../../stores/editor";
-import { url } from "@templora/core/schema";
+import { url } from "@arunraj.today/templora-core/schema";
 import { LocalImage } from "../assets/Assets";
 import { Saved } from "../components/Saved";
 import { Tile, Slot } from "./Drag";
@@ -21,7 +21,7 @@ import {
   resolveStyle,
   type NodeBlock,
   type Palette,
-} from "@templora/core/design";
+} from "@arunraj.today/templora-core/design";
 export const Tools = memo(function Tools() {
   const [q, search] = useState("");
   return (

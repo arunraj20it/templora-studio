@@ -1,7 +1,7 @@
 import { expect, it } from "vitest";
-import { templates, previewData, templateTopics } from "@templora/templates";
-import { themes } from "@templora/themes";
-import { Templora, themeSchema } from "@templora/core";
+import { templates, previewData, templateTopics } from "@arunraj.today/templora-templates";
+import { themes } from "@arunraj.today/templora-themes";
+import { Templora, themeSchema } from "@arunraj.today/templora-core";
 import { mailRequest } from "../apps/web/src/services/mail";
 const studio = new Templora();
 it("ships distinct scenario messages with usable examples and actions", () => {

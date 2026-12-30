@@ -4,8 +4,8 @@ import {
   upgradeTheme,
   type Palette,
   type Design,
-} from "@templora/core/design";
-import { id } from "@templora/core/schema";
+} from "@arunraj.today/templora-core/design";
+import { id } from "@arunraj.today/templora-core/schema";
 import { presets, uid, type Draft } from "../lib/catalog";
 import { db } from "./db";
 import { download } from "./files";

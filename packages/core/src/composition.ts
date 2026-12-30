@@ -1,4 +1,4 @@
-import type { Composition } from "@templora/templates";
+import type { Composition } from "@arunraj.today/templora-templates";
 import type { Design, Leaf, NodeBlock, Style } from "./design.js";
 
 // Called once when upgrading a matching flat built-in. The result is ordinary editable v2 data.

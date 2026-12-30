@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { answer, modelNames, routes } from "./ollama";
 import { geminiRequest } from "./gemini";
-import type { TemplateProvider } from "@templora/core/schema";
+import type { TemplateProvider } from "@arunraj.today/templora-core/schema";
 export const names = {
   ollama: "Ollama",
   openai: "OpenAI",

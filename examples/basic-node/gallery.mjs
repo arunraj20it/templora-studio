@@ -1,4 +1,4 @@
-import { templates, templateTopics } from "@templora/templates";
+import { templates, templateTopics } from "@arunraj.today/templora-templates";
 export function gallery() {
   return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Templora Studio — Email previews</title>

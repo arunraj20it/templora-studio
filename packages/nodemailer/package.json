@@ -1,5 +1,5 @@
 {
-  "name": "@templora/nodemailer",
+  "name": "@arunraj.today/templora-nodemailer",
   "description": "Send transactional email through your own Nodemailer transport with typed template helpers for Node.js.",
   "version": "0.1.0",
   "type": "module",
@@ -24,7 +24,7 @@
     "build": "tsc -p ."
   },
   "dependencies": {
-    "@templora/core": "workspace:^"
+    "@arunraj.today/templora-core": "workspace:^"
   },
   "peerDependencies": {
     "nodemailer": "^11.1.0"

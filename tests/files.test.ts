@@ -1,6 +1,6 @@
 import { it, expect } from "vitest";
-import { Templora } from "@templora/core";
-import { themes } from "@templora/themes";
+import { Templora } from "@arunraj.today/templora-core";
+import { themes } from "@arunraj.today/templora-themes";
 import { mkdtemp, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

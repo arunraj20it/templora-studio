@@ -1,4 +1,4 @@
-import type { Design, NodeBlock, Style } from "@templora/core/design";
+import type { Design, NodeBlock, Style } from "@arunraj.today/templora-core/design";
 import { uid } from "../../lib/catalog";
 export const looks = [
   {

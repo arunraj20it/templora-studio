@@ -6,7 +6,20 @@ function pnpm(...args) {
   });
 }
 const dry = process.argv.includes("--dry-run");
-if (!dry) pnpm("audit", "--prod", "--audit-level", "high");
+const registry = "--registry=https://registry.npmjs.org/";
+if (!dry) {
+  pnpm("audit", "--prod", "--audit-level", "high", registry);
+  const account = execFileSync(
+    process.execPath,
+    [process.env.npm_execpath, "whoami", registry],
+    { encoding: "utf8" },
+  ).trim();
+  if (
+    !account ||
+    packages.some(({ name }) => !name.startsWith("@" + account + "/"))
+  )
+    throw Error("Sign in to npm as the owner of the personal package scope.");
+}
 for (const { file } of packages)
   pnpm(
     "publish",
@@ -15,5 +28,5 @@ for (const { file } of packages)
     "--access",
     "public",
     "--no-git-checks",
-    "--registry=https://registry.npmjs.org/",
+    registry,
   );

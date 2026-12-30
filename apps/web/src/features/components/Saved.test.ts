@@ -2,7 +2,7 @@ import { it, expect } from "vitest";
 import { builtins, presets, type Draft } from "../../lib/catalog";
 import { propagate } from "./Saved";
 import { fork } from "../themes/Themes";
-import { paletteSchema } from "@templora/core/design";
+import { paletteSchema } from "@arunraj.today/templora-core/design";
 import { make } from "./library";
 it("isolates cloned themes", () => {
   const p = fork(presets[0]!);

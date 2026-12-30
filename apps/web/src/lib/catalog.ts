@@ -1,12 +1,12 @@
-import { templates, templateTopics, artDirection } from "@templora/templates";
-import { themes } from "@templora/themes";
+import { templates, templateTopics, artDirection } from "@arunraj.today/templora-templates";
+import { themes } from "@arunraj.today/templora-themes";
 import {
   upgradeTemplate,
   upgradeTheme,
   type Design as Template,
   type Palette as Theme,
   type Leaf,
-} from "@templora/core/design";
+} from "@arunraj.today/templora-core/design";
 export const builtins = templates.map((v) => upgradeTemplate(v));
 export const topicFor = (id: string) => templateTopics[id] ?? "Essentials";
 const index = new Map(

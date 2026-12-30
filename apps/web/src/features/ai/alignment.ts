@@ -1,4 +1,4 @@
-import type { NodeBlock } from "@templora/core/design";
+import type { NodeBlock } from "@arunraj.today/templora-core/design";
 
 // Only handle complete alignment commands. Mixed requests stay with the model.
 export function alignmentPatch(

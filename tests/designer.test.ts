@@ -8,9 +8,9 @@ import {
   designSchema,
   renderTemplate,
   Templora,
-} from "@templora/core";
-import { themes } from "@templora/themes";
-import { templates } from "@templora/templates";
+} from "@arunraj.today/templora-core";
+import { themes } from "@arunraj.today/templora-themes";
+import { templates } from "@arunraj.today/templora-templates";
 const theme = upgradeTheme(themes[2]),
   template = upgradeTemplate(templates[0]);
 it("uses exactly the same validated output for SDK v2 and direct rendering", async () => {
@@ -93,7 +93,7 @@ it("rejects duplicate IDs, invalid styles and invalid link targets", () => {
     expect(() => designSchema.parse({ ...template, blocks })).toThrow();
 });
 it("rejects unfinished URLs without throwing inside safeParse", async () => {
-  const { url } = await import("@templora/core/schema");
+  const { url } = await import("@arunraj.today/templora-core/schema");
   for (const value of ["", "h", "https://", "/relative", "http://example.com"])
     expect(url.safeParse(value).success).toBe(false);
 });

@@ -2,7 +2,7 @@ import { useDraggable } from "@dnd-kit/core";
 import { archive } from "../../hooks/persistence";
 import { useLiveQuery } from "dexie-react-hooks";
 import { Link } from "react-router-dom";
-import { type NodeBlock, designSchema } from "@templora/core/design";
+import { type NodeBlock, designSchema } from "@arunraj.today/templora-core/design";
 import { uid, type Draft } from "../../lib/catalog";
 import { db } from "../../services/db";
 import { B, fail } from "../../components/ui";

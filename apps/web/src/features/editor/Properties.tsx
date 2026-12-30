@@ -7,8 +7,8 @@ import {
   resolveStyle,
   type Style,
   type Palette,
-} from "@templora/core/design";
-import { url } from "@templora/core/schema";
+} from "@arunraj.today/templora-core/design";
+import { url } from "@arunraj.today/templora-core/schema";
 import {
   change,
   edit,

@@ -30,9 +30,9 @@ import {
   search,
 } from "../../lib/catalog";
 import { B, Icon, Modal, fail } from "../../components/ui";
-import type { Design as Template } from "@templora/core/design";
+import type { Design as Template } from "@arunraj.today/templora-core/design";
 import { Thumb } from "./Thumb";
-import { artDirection } from "@templora/templates";
+import { artDirection } from "@arunraj.today/templora-templates";
 const layouts = Array.from(
   new Set(Object.values(artDirection).map(([layout]) => layout)),
 ).sort();

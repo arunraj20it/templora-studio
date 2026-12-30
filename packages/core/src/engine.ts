@@ -11,3 +11,19 @@ export function renderer(mjml: Compiler) {
     return compile(upgradeTemplate(template), upgradeTheme(theme), data);
   };
 }
+
+// Both runtimes compile the same validated MJML with external includes disabled.
+export function mrmlCompiler(engine: import("mrml").Engine): Compiler {
+  engine.setParserOptions({ includeLoader: { type: "noop" } });
+  engine.setRenderOptions({
+    disableComments: false,
+    fonts: {},
+    socialIconOrigin: null,
+  });
+  return async (markup) => {
+    const result = engine.toHtml(markup);
+    if (result.type === "error")
+      throw new Error("MJML compilation failed: " + result.message);
+    return { html: result.content, errors: [] };
+  };
+}

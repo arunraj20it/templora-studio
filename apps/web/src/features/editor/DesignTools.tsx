@@ -14,7 +14,7 @@ import {
   type NodeBlock,
   type Palette,
   type Style,
-} from "@templora/core/design";
+} from "@arunraj.today/templora-core/design";
 import { B } from "../../components/ui";
 import { change, all, edit } from "../../stores/editor";
 import { looks, restyle } from "./looks";

@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
 import { useNavigate } from "react-router-dom";
-import { paletteSchema, type Design } from "@templora/core/design";
+import { paletteSchema, type Design } from "@arunraj.today/templora-core/design";
 import { Sparkles } from "lucide-react";
 import { presets, uid, categories } from "../../lib/catalog";
 import { db, copy } from "../../services/db";

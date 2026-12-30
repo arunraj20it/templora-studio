@@ -1,10 +1,10 @@
-import type { Design } from "@templora/core/design";
+import type { Design } from "@arunraj.today/templora-core/design";
 export function example(doc: Design, language: string, subject: string) {
   const file = doc.id;
   if (language === "node")
     return `// Save beside ${file}.templora.json. Use the matching Templora SDK build.
 import { readFile } from "node:fs/promises"
-import { renderTemplate } from "@templora/core"
+import { renderTemplate } from "@arunraj.today/templora-core"
 import nodemailer from "nodemailer"
 const {template,theme,images} = JSON.parse(await readFile(new URL("./${file}.templora.json",import.meta.url),"utf8"))
 if (images?.length) throw Error("Use public HTTPS images before rendering.")

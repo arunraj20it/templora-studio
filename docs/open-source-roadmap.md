@@ -9,7 +9,7 @@ Ship a local-first email designer that produces useful files even if Templora di
 | Audience | First useful action | Distribution |
 | --- | --- | --- |
 | Designer on Windows | Install, launch from Start, choose a template and export | Signed x64 setup EXE from GitHub Releases |
-| Developer trying Studio | Run one command and open the editor on localhost | Proposed private-beta launcher, later public `npx @templora/studio` |
+| Developer trying Studio | Run one command and open the editor on localhost | Proposed private-beta launcher, later public `npx @arunraj.today/templora-studio` |
 | Application developer | Render JSON with application data or load an HTML file | Four independently installable npm packages, plus standalone HTML and text |
 | Contributor | Clone, install from the lockfile, run tests and edit | Public source repository and contribution guide |
 
@@ -101,7 +101,7 @@ Verify a clean standard-user VM with no Node or Rust, correct icons and Start me
 
 Before public distribution confirm the publisher identity and signing budget, sign and timestamp app and installer, verify signatures, publish SHA-256 sums and attach assets to a versioned GitHub Release. Explain prerequisites and data retention. Follow [Windows signing guidance](https://v2.tauri.app/distribute/sign/windows/). Do not advise users to disable Windows protections.
 
-**Launcher contract.** A future @templora/studio package serves the built assets on loopback only, opens the default browser and supports a no-open flag. Use a predictable origin so IndexedDB drafts stay discoverable. If busy, verify the existing Studio instance or explain the port conflict before switching origins. Serve only the packaged static files. No arbitrary filesystem access or provider proxy by default. Test outside the monorepo.
+**Launcher contract.** A future @arunraj.today/templora-studio package serves the built assets on loopback only, opens the default browser and supports a no-open flag. Use a predictable origin so IndexedDB drafts stay discoverable. If busy, verify the existing Studio instance or explain the port conflict before switching origins. Serve only the packaged static files. No arbitrary filesystem access or provider proxy by default. Test outside the monorepo.
 
 ## 07–08 · Optional AI on the same editor path
 

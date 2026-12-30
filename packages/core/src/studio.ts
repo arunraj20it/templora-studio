@@ -1,7 +1,7 @@
 import { open, realpath } from "node:fs/promises";
 import { dirname, join } from "node:path";
-import { templates } from "@templora/templates";
-import { themes } from "@templora/themes";
+import { templates } from "@arunraj.today/templora-templates";
+import { themes } from "@arunraj.today/templora-themes";
 import { id, themeSchema, type Data } from "./schema.js";
 import { upgradeTemplate, upgradeTheme } from "./design.js";
 import { compile } from "./render.js";

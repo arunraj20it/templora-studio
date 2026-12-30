@@ -1,5 +1,5 @@
 {
-  "name": "@templora/core",
+  "name": "@arunraj.today/templora-core",
   "description": "Render responsive transactional emails from JSON and MJML with a typed Node.js SDK. Includes HTML and plain text.",
   "version": "0.1.0",
   "type": "module",
@@ -36,11 +36,11 @@
     "build": "tsc -p ."
   },
   "dependencies": {
-    "mjml": "^5.4.1",
     "sanitize-html": "^2.17.0",
     "zod": "^4",
-    "@templora/themes": "workspace:^",
-    "@templora/templates": "workspace:^"
+    "@arunraj.today/templora-themes": "workspace:^",
+    "@arunraj.today/templora-templates": "workspace:^",
+    "mrml": "2.0.0"
   },
   "funding": "https://buymeacoffee.com/arunraj.today",
   "license": "MIT",

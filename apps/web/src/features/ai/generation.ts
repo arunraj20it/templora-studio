@@ -5,7 +5,7 @@ import {
   type Design,
   type Palette,
   type NodeBlock,
-} from "@templora/core/design";
+} from "@arunraj.today/templora-core/design";
 import { z } from "zod";
 import { uid } from "../../lib/catalog";
 import { connect, identity, keys, type Config } from "./providers";

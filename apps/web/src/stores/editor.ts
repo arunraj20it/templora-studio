@@ -1,6 +1,6 @@
 import { create } from "zustand";
 import type { Draft } from "../lib/catalog";
-import type { NodeBlock, Leaf } from "@templora/core/design";
+import type { NodeBlock, Leaf } from "@arunraj.today/templora-core/design";
 import { uid } from "../lib/catalog";
 export function all(d: Draft): NodeBlock[] {
   return d.doc.blocks.flatMap((b) =>

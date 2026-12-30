@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useForm } from "react-hook-form";
 import { useLiveQuery } from "dexie-react-hooks";
-import { url } from "@templora/core/schema";
+import { url } from "@arunraj.today/templora-core/schema";
 import { uid } from "../../lib/catalog";
 import { db } from "../../services/db";
 import { B, Modal, fail } from "../../components/ui";

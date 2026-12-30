@@ -3,7 +3,7 @@
 ## Delivered
 
 1. Strict TypeScript workspace. The schema entry point uses Zod alone. Templates contain version, id, name, category, description, subject, theme, variables and ordered blocks. Supported blocks are brand, header, text, button, image, card, otp, spacer, divider, html, footer and signature. See [the schema](../packages/core/src/schema.ts).
-2. Built-in data packages have no runtime dependencies. Core indexes validated copies by ID once. Each render resolves local overrides, checks variables, encodes interpolated content, validates complete link targets, and generates both HTML and text from the same blocks. MJML runs with strict validation and includes disabled. Custom markup allows a small formatting subset with no attributes. Rendered personal data is never cached by the SDK.
+2. Built-in data packages have no runtime dependencies. Core indexes validated copies by ID once. Each render resolves local overrides, checks variables, encodes interpolated content, validates complete link targets, and generates both HTML and text from the same blocks. MRML compiles the generated MJML with includes disabled. The Node SDK and web worker use the same compiler configuration. Custom markup allows a small formatting subset with no attributes. Rendered personal data is never cached by the SDK.
 3. The transport adapter delegates rendering to core and returns the original transport result. Tests exercise mocked success and failure, and real local MIME serialization. Examples use Node, Express and JSON. No account or database is required.
 
 ## Boundaries

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { change, useEditor } from "../../stores/editor";
 import { B } from "../../components/ui";
 import { Field } from "./Properties";
-import { dataSchema } from "@templora/core/schema";
+import { dataSchema } from "@arunraj.today/templora-core/schema";
 export function Variables() {
   const d = useEditor((s) => s.draft!.doc),
     [name, set] = useState("");

@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { designSchema } from "@templora/core/design";
+import { designSchema } from "@arunraj.today/templora-core/design";
 
 // A small model should write the message, not invent editor metadata or block IDs.
 const text = z.string();

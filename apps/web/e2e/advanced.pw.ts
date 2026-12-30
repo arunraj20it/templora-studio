@@ -1,6 +1,6 @@
 import { test, expect, type Page } from "@playwright/test";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
-import { templates } from "@templora/templates";
+import { templates } from "@arunraj.today/templora-templates";
 async function download(page: Page, text: string) {
   const pending = page.waitForEvent("download");
   await page.getByRole("dialog").getByText(text, { exact: true }).click();

@@ -24,7 +24,6 @@
   },
   "devDependencies": {
     "@types/node": "^22",
-    "@types/mjml": "^5",
     "@types/sanitize-html": "^2",
     "typescript": "~5.9.3",
     "vitest": "^4",
@@ -33,10 +32,10 @@
     "prettier": "^3",
     "nodemailer": "^11.1.0",
     "express": "^5",
-    "@templora/core": "workspace:*",
-    "@templora/nodemailer": "workspace:*",
-    "@templora/templates": "workspace:*",
-    "@templora/themes": "workspace:*"
+    "@arunraj.today/templora-core": "workspace:*",
+    "@arunraj.today/templora-nodemailer": "workspace:*",
+    "@arunraj.today/templora-templates": "workspace:*",
+    "@arunraj.today/templora-themes": "workspace:*"
   },
   "funding": "https://buymeacoffee.com/arunraj.today",
   "license": "MIT",

@@ -1,7 +1,7 @@
 import { useState, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import { Upload, Download } from "lucide-react";
-import { type Palette } from "@templora/core/design";
+import { type Palette } from "@arunraj.today/templora-core/design";
 import { db, copy } from "../../services/db";
 import { desktop, saveNative } from "../../services/desktop";
 import { example, clipboard } from "../../services/examples";

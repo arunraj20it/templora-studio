@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import type { Design, Palette } from "@templora/core/design";
+import type { Design, Palette } from "@arunraj.today/templora-core/design";
 type Result = { html: string; text: string; subject: string };
 let worker: Worker | undefined;
 let seq = 0;

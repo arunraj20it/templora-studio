@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
-import { templates } from "@templora/templates";
+import { templates } from "@arunraj.today/templora-templates";
 const read = (file) => readFileSync(file, "utf8");
 const directory = resolve("artifacts/site");
 const home = read(resolve(directory, "index.html"));

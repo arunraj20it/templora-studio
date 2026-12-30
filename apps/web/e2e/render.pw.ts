@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { Templora } from "@templora/core";
+import { Templora } from "@arunraj.today/templora-core";
 test("OTP preview uses the same data as Node", async ({ page }) => {
   page.on("pageerror", (e) => console.log(e.message));
   await page.goto("/");

@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { templateSchema, themeSchema, id, url } from "./schema.js";
-import { compositionFor } from "@templora/templates";
+import { compositionFor } from "@arunraj.today/templora-templates";
 import { compose } from "./composition.js";
 const color = z.string().regex(/^#[a-fA-F0-9]{6}$/);
 const px = z.int().min(0).max(100);

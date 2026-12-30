@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { templates, artDirection } from "@templora/templates";
+import { templates, artDirection } from "@arunraj.today/templora-templates";
 import { readFile } from "node:fs/promises";
 test("browse distinct layout treatments and open a two-column email", async ({
   page,

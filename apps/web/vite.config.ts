@@ -4,7 +4,6 @@ import react from "@vitejs/plugin-react";
 import tailwind from "@tailwindcss/vite";
 import { mailPlugin } from "./server/mail.ts";
 export default defineConfig({
-  resolve: { dedupe: ["cheerio"] },
   plugins: [react(), tailwind(), mailPlugin(), settingsPlugin()],
   build: {
     rolldownOptions: {
@@ -25,8 +24,9 @@ export default defineConfig({
     },
   },
   optimizeDeps: {
+    exclude: ["mrml"],
     entries: ["index.html", "src/features/preview/worker.ts"],
-    include: ["mjml-browser", "@templora/core > sanitize-html"],
+    include: ["@arunraj.today/templora-core > sanitize-html"],
   },
   worker: { format: "es" },
 });

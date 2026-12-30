@@ -1,8 +1,8 @@
 import { it, expect, vi } from "vitest";
 import nodemailer from "nodemailer";
-import { createTemploraTransport } from "@templora/nodemailer";
-import { previewData } from "@templora/templates";
-import { Templora } from "@templora/core";
+import { createTemploraTransport } from "@arunraj.today/templora-nodemailer";
+import { previewData } from "@arunraj.today/templora-templates";
+import { Templora } from "@arunraj.today/templora-core";
 const from = "sender@example.com",
   to = "recipient@example.com";
 it("uses the same renderer for every helper and alternate layout", async () => {

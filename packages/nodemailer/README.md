@@ -1,10 +1,10 @@
-# @templora/nodemailer
+# @arunraj.today/templora-nodemailer
 
-Install with `npm install @templora/nodemailer nodemailer@11`. Use Node.js 22.13+ and ESM.
+Install with `npm install @arunraj.today/templora-nodemailer nodemailer@11`. Use Node.js 22.13+ and ESM.
 
 ```js
 import nodemailer from "nodemailer";
-import { createTemploraTransport } from "@templora/nodemailer";
+import { createTemploraTransport } from "@arunraj.today/templora-nodemailer";
 const transporter = nodemailer.createTransport({
   streamTransport: true,
   buffer: true,

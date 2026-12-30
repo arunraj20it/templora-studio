@@ -1,7 +1,7 @@
 import { it, expect } from "vitest";
 import { legacy, readJson } from "./files";
 import { builtins, presets } from "../lib/catalog";
-import { templates } from "@templora/templates";
+import { templates } from "@arunraj.today/templora-templates";
 const file = (v: unknown) =>
   new File([JSON.stringify(v)], "design.json", { type: "application/json" });
 it("round trips compatible templates through v1 and v2", async () => {

@@ -1,6 +1,6 @@
 import Dexie, { type Table } from "dexie";
 import { uid, type Draft, type Palette } from "../lib/catalog";
-import type { Design as Template } from "@templora/core/design";
+import type { Design as Template } from "@arunraj.today/templora-core/design";
 class StudioDB extends Dexie {
   versions!: Table<
     { key: string; owner: string; snapshot: Draft; theme?: Palette },
@@ -12,7 +12,7 @@ class StudioDB extends Dexie {
     {
       id: string;
       name: string;
-      block: import("@templora/core/design").NodeBlock;
+      block: import("@arunraj.today/templora-core/design").NodeBlock;
     },
     string
   >;

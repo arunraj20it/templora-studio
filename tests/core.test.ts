@@ -1,5 +1,5 @@
 import { it, expect } from "vitest";
-import { renderTemplate, themeSchema, templateSchema } from "@templora/core";
+import { renderTemplate, themeSchema, templateSchema } from "@arunraj.today/templora-core";
 const theme = {
   version: 1,
   id: "blue",

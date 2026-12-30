@@ -1,9 +1,9 @@
 import { gallery } from "./gallery.mjs";
 import nodemailer from "nodemailer";
-import { createTemploraTransport } from "@templora/nodemailer";
+import { createTemploraTransport } from "@arunraj.today/templora-nodemailer";
 import { mkdir, writeFile } from "node:fs/promises";
-import { templates, previewData } from "@templora/templates";
-import { Templora } from "@templora/core";
+import { templates, previewData } from "@arunraj.today/templora-templates";
+import { Templora } from "@arunraj.today/templora-core";
 const studio = new Templora();
 const live = process.argv.includes("--send");
 function env(key) {

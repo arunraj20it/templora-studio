@@ -1,4 +1,4 @@
-import type { Design } from "@templora/core/design";
+import type { Design } from "@arunraj.today/templora-core/design";
 
 export const example = {
   version: 2,

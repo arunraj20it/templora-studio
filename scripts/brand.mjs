@@ -1,6 +1,6 @@
 import { createRequire } from "node:module";
 import { readFileSync } from "node:fs";
-import { templates } from "@templora/templates";
+import { templates } from "@arunraj.today/templora-templates";
 const requireWeb = createRequire(
   new URL("../apps/web/package.json", import.meta.url),
 );

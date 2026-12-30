@@ -2,7 +2,7 @@ import { alignmentPatch } from "./alignment";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Sparkles } from "lucide-react";
-import type { Palette } from "@templora/core/design";
+import type { Palette } from "@arunraj.today/templora-core/design";
 import { B, Modal } from "../../components/ui";
 import { useEditor, change, get, find, all } from "../../stores/editor";
 import { db } from "../../services/db";

@@ -1,5 +1,6 @@
-import mjml from "mjml";
-import { renderer } from "./engine.js";
-export const renderTemplate = renderer(mjml);
+import { Engine } from "mrml";
+import { renderer, mrmlCompiler } from "./engine.js";
 import { validatedRenderer } from "./compile.js";
-export const compile = validatedRenderer(mjml);
+const compiler = mrmlCompiler(new Engine());
+export const renderTemplate = renderer(compiler);
+export const compile = validatedRenderer(compiler);

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
 import { ListChecks } from "lucide-react";
-import { type Palette } from "@templora/core/design";
+import { type Palette } from "@arunraj.today/templora-core/design";
 import { Icon, Modal, B } from "../../components/ui";
 import { db } from "../../services/db";
 import { set, useEditor } from "../../stores/editor";
