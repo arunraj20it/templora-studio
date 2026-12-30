@@ -1,0 +1,53 @@
+{
+  "name": "@templora/templates",
+  "description": "234 editable transactional email templates with sample data for verification, onboarding, billing and more.",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {},
+  "funding": "https://buymeacoffee.com/arunraj.today",
+  "license": "MIT",
+  "keywords": [
+    "templora",
+    "transactional-email",
+    "html-email",
+    "typescript",
+    "nodejs",
+    "email-templates",
+    "otp",
+    "onboarding",
+    "mjml",
+    "responsive-email",
+    "html-emails",
+    "password-reset",
+    "email-verification"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arunraj20it/templora-studio.git",
+    "directory": "packages/templates"
+  },
+  "homepage": "https://github.com/arunraj20it/templora-studio/tree/main/packages/templates#readme",
+  "bugs": {
+    "url": "https://github.com/arunraj20it/templora-studio/issues"
+  }
+}

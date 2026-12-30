@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 128" width="900" height="128" role="img" aria-label="Support Templora Studio on Buy Me a Coffee">
+<defs><linearGradient id="bg"><stop stop-color="#171530"/><stop offset="1" stop-color="#5134bc"/></linearGradient></defs>
+<rect width="900" height="128" rx="22" fill="url(#bg)"/>
+<path d="M492 0h96l-36 128h-96zM552 128 676 0h-72z" fill="#b99aff" opacity=".14"/>
+<g font-family="Arial,sans-serif" font-weight="700">
+<text x="36" y="54" font-size="29" fill="#ffffff">Support Templora Studio</text>
+<text x="36" y="87" font-size="20" font-weight="400" fill="#92f6df">Help keep the editor free and open source.</text>
+<rect x="601" y="33" width="264" height="62" rx="16" fill="#ffdc56"/>
+<text x="624" y="72" font-size="23" fill="#251a38">Buy me a coffee</text></g>
+<g color="#251a38" transform="translate(813,46) scale(1.08)"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12h19v8a7 7 0 0 1-7 7h-5a7 7 0 0 1-7-7zM24 14h2a4 4 0 0 1 0 8h-2M10 8c-3-3 2-3 0-6m6 6c-3-3 2-3 0-6M3 30h24"/>
+</g></g></svg>

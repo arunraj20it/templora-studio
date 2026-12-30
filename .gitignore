@@ -155,3 +155,21 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Templora Studio
+dist/
+artifacts/
+coverage/
+.pnpm-store/
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+.npmrc
+*.eml
+*.templora.json
+apps/web/src-tauri/target/
+apps/web/src-tauri/gen/
+playwright-report/
+test-results/

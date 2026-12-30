@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "invitation",
+  "name": "Invitation",
+  "category": "business",
+  "description": "Invite a teammate",
+  "theme": "ink",
+  "subject": "Join the team",
+  "variables": { "name": { "required": true } },
+  "blocks": [
+    { "type": "brand" },
+    { "type": "header", "text": "Welcome, {{name}}" },
+    {
+      "type": "text",
+      "text": "You have been invited to join our design team."
+    },
+    {
+      "type": "button",
+      "text": "View invitation",
+      "url": "https://example.com/invite"
+    },
+    { "type": "signature" }
+  ]
+}

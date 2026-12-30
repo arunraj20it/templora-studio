@@ -1,0 +1,51 @@
+{
+  "name": "@templora/themes",
+  "description": "Theme responsive email templates with 18 reusable palettes, brand colors and typography presets.",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {},
+  "funding": "https://buymeacoffee.com/arunraj.today",
+  "license": "MIT",
+  "keywords": [
+    "templora",
+    "transactional-email",
+    "html-email",
+    "typescript",
+    "nodejs",
+    "email-themes",
+    "design-tokens",
+    "branding",
+    "responsive-email",
+    "email-design",
+    "email-templates"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arunraj20it/templora-studio.git",
+    "directory": "packages/themes"
+  },
+  "homepage": "https://github.com/arunraj20it/templora-studio/tree/main/packages/themes#readme",
+  "bugs": {
+    "url": "https://github.com/arunraj20it/templora-studio/issues"
+  }
+}

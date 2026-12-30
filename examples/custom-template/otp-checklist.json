@@ -1,0 +1,97 @@
+{
+  "version": 2,
+  "id": "otp-checklist",
+  "name": "Sign-in code and checklist",
+  "category": "authentication",
+  "theme": "ruby",
+  "description": "Red and yellow sign-in email with a short checklist and one action.",
+  "subject": "Your sign-in code",
+  "width": 560,
+  "variables": {
+    "otp": { "required": true, "example": "048291" },
+    "verificationUrl": {
+      "required": true,
+      "example": "https://example.com/verify"
+    }
+  },
+  "blocks": [
+    {
+      "id": "banner",
+      "content": { "type": "text", "text": "ACCOUNT SECURITY" },
+      "style": {
+        "background": "#991B1B",
+        "color": "#FFF2A8",
+        "weight": "700",
+        "fontSize": 13,
+        "padding": 16,
+        "align": "center"
+      }
+    },
+    {
+      "id": "heading",
+      "content": { "type": "header", "text": "Your sign-in code" },
+      "style": {
+        "color": "#841919",
+        "fontSize": 30,
+        "align": "center",
+        "padding": 18
+      }
+    },
+    {
+      "id": "code",
+      "content": { "type": "otp", "text": "{{otp}}" },
+      "style": {
+        "background": "#FFDF54",
+        "color": "#681515",
+        "align": "center",
+        "fontSize": 36,
+        "weight": "700",
+        "radius": 12,
+        "padding": 20
+      }
+    },
+    {
+      "id": "steps",
+      "content": { "type": "header", "text": "Before you sign in" },
+      "style": { "color": "#841919", "fontSize": 18, "padding": 12 }
+    },
+    {
+      "id": "checklist",
+      "content": {
+        "type": "text",
+        "text": "• Confirm you requested this code.\n• Enter it only on the sign-in page.\n• Never share it with anyone."
+      },
+      "style": { "color": "#392020", "lineHeight": 1.7, "padding": 12 }
+    },
+    {
+      "id": "verify",
+      "content": {
+        "type": "button",
+        "text": "Continue to sign in",
+        "url": "{{verificationUrl}}"
+      },
+      "style": {
+        "background": "#AD1818",
+        "color": "#FFFFFF",
+        "weight": "700",
+        "align": "center",
+        "radius": 10,
+        "padding": 16
+      }
+    },
+    {
+      "id": "notice",
+      "content": {
+        "type": "footer",
+        "text": "If you didn’t request this code, ignore this email."
+      },
+      "style": {
+        "background": "#FFF6CF",
+        "color": "#653B18",
+        "fontSize": 14,
+        "padding": 16,
+        "align": "center"
+      }
+    }
+  ]
+}

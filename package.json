@@ -1,0 +1,63 @@
+{
+  "name": "templora-studio",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.10.0",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "test": "vitest run",
+    "example": "node examples/basic-node/index.mjs",
+    "lint": "eslint packages examples tests scripts apps/web/src apps/web/server",
+    "format": "prettier --write packages examples tests scripts docs apps/web/src",
+    "check": "pnpm build && pnpm lint && pnpm test && pnpm example",
+    "packaging": "pnpm check && node scripts/pack.mjs",
+    "release:npm": "pnpm packaging && pnpm smoke && node scripts/publish.mjs",
+    "pack:local": "node scripts/pack.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "release:dry": "node scripts/publish.mjs --dry-run",
+    "benchmark": "node scripts/benchmark.mjs",
+    "dev": "pnpm --filter @templora/web dev",
+    "desktop:build": "pnpm --filter @templora/web exec tauri build --bundles nsis",
+    "desktop:dev": "pnpm --filter @templora/web exec tauri dev",
+    "brand": "node scripts/brand.mjs",
+    "site:build": "node scripts/site.mjs && node scripts/check-site.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/mjml": "^5",
+    "@types/sanitize-html": "^2",
+    "typescript": "~5.9.3",
+    "vitest": "^4",
+    "eslint": "^10",
+    "typescript-eslint": "^8",
+    "prettier": "^3",
+    "nodemailer": "^11.1.0",
+    "express": "^5",
+    "@templora/core": "workspace:*",
+    "@templora/nodemailer": "workspace:*",
+    "@templora/templates": "workspace:*",
+    "@templora/themes": "workspace:*"
+  },
+  "funding": "https://buymeacoffee.com/arunraj.today",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arunraj20it/templora-studio.git"
+  },
+  "homepage": "https://github.com/arunraj20it/templora-studio#readme",
+  "bugs": {
+    "url": "https://github.com/arunraj20it/templora-studio/issues"
+  },
+  "keywords": [
+    "email-builder",
+    "email-editor",
+    "email-templates",
+    "responsive-email",
+    "mjml",
+    "nodemailer",
+    "drag-and-drop",
+    "local-first",
+    "typescript"
+  ],
+  "description": "Open-source drag-and-drop email builder and TypeScript SDK for Node.js. Customize 234 responsive email templates, render MJML to HTML and plain text, and test with Nodemailer or Gmail."
+}

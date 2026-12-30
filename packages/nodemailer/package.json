@@ -1,0 +1,56 @@
+{
+  "name": "@templora/nodemailer",
+  "description": "Send transactional email through your own Nodemailer transport with typed template helpers for Node.js.",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "@templora/core": "workspace:^"
+  },
+  "peerDependencies": {
+    "nodemailer": "^11.1.0"
+  },
+  "funding": "https://buymeacoffee.com/arunraj.today",
+  "license": "MIT",
+  "keywords": [
+    "templora",
+    "transactional-email",
+    "html-email",
+    "typescript",
+    "nodejs",
+    "nodemailer",
+    "smtp",
+    "email-delivery",
+    "email-templates",
+    "smtp-transport",
+    "mjml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arunraj20it/templora-studio.git",
+    "directory": "packages/nodemailer"
+  },
+  "homepage": "https://github.com/arunraj20it/templora-studio/tree/main/packages/nodemailer#readme",
+  "bugs": {
+    "url": "https://github.com/arunraj20it/templora-studio/issues"
+  }
+}

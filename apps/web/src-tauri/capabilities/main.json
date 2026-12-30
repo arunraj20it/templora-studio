@@ -1,0 +1,10 @@
+{
+  "identifier": "studio-main",
+  "description": "Only the local main window can request a user-selected export.",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "allow-save-document"
+  ]
+}

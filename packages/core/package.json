@@ -1,0 +1,68 @@
+{
+  "name": "@templora/core",
+  "description": "Render responsive transactional emails from JSON and MJML with a typed Node.js SDK. Includes HTML and plain text.",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./schema": {
+      "types": "./dist/schema.d.ts",
+      "import": "./dist/schema.js"
+    },
+    "./design": {
+      "types": "./dist/design.d.ts",
+      "import": "./dist/design.js"
+    },
+    "./engine": {
+      "types": "./dist/engine.d.ts",
+      "import": "./dist/engine.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "mjml": "^5.4.1",
+    "sanitize-html": "^2.17.0",
+    "zod": "^4",
+    "@templora/themes": "workspace:^",
+    "@templora/templates": "workspace:^"
+  },
+  "funding": "https://buymeacoffee.com/arunraj.today",
+  "license": "MIT",
+  "keywords": [
+    "templora",
+    "transactional-email",
+    "html-email",
+    "typescript",
+    "nodejs",
+    "mjml",
+    "email-renderer",
+    "json-schema",
+    "email-templates",
+    "responsive-email"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arunraj20it/templora-studio.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/arunraj20it/templora-studio/tree/main/packages/core#readme",
+  "bugs": {
+    "url": "https://github.com/arunraj20it/templora-studio/issues"
+  }
+}
