@@ -1,5 +1,5 @@
 import { mkdirSync, writeFileSync, copyFileSync } from "node:fs";
-import { Templora } from "@arunraj.today/templora-core";
+import { Templora } from "@arunraj.today/templora";
 import { templates, templateTopics, previewData } from "@arunraj.today/templora-templates";
 
 const out = "artifacts/site";
@@ -106,7 +106,7 @@ page(
         `<a href="${slug(name)}/index.html"><strong>${esc(name)} ↗</strong><span>${esc(list[0].name)} + ${list.length - 1} more</span></a>`,
     )
     .join("")}</div></section>
-<section id="start"><small>DEVELOPER QUICKSTART</small><h2>Render emails in Node.js</h2><p>Install the <a href="https://www.npmjs.com/package/@arunraj.today/templora-core">TypeScript SDK</a> and choose a template above for a runnable example.</p><pre><code>npm install @arunraj.today/templora-core</code></pre><h2>Run the editor locally</h2><p>Use Node.js 22.13+ and pnpm 11.10.0. ${github ? `<a href="${github}">Get the source on GitHub</a>.` : "Open the project folder."}</p>
+<section id="start"><small>DEVELOPER QUICKSTART</small><h2>Render emails in Node.js</h2><p>Install the <a href="https://www.npmjs.com/package/@arunraj.today/templora">TypeScript SDK</a> and choose a template above for a runnable example.</p><pre><code>npm install @arunraj.today/templora</code></pre><h2>Run the editor locally</h2><p>Use Node.js 22.13+ and pnpm 11.10.0. ${github ? `<a href="${github}">Get the source on GitHub</a>.` : "Open the project folder."}</p>
 <pre><code>${github ? `git clone ${github}.git\ncd ${repo.split("/")[1]}\n` : ""}pnpm install --frozen-lockfile
 pnpm build
 pnpm dev</code></pre><p>Open the address printed by Vite. Choose a template, edit the blocks and export HTML, plain text or an editable project. Run <code>pnpm example</code> to generate offline previews. SMTP and AI connections are optional.</p></section>`,
@@ -117,7 +117,7 @@ for (const [name, list] of Object.entries(groups)) {
   for (const t of list) {
     const data = previewData(t.id);
     const { subject, html } = await studio.render(t.id, data);
-    const code = `import { Templora } from "@arunraj.today/templora-core";\nconst studio = new Templora();\nconst { subject, html, text } = await studio.render(\n  "${t.id}",\n  ${JSON.stringify(data, null, 2).replaceAll("\n", "\n  ")}\n);`;
+    const code = `import { Templora } from "@arunraj.today/templora";\nconst studio = new Templora();\nconst { subject, html, text } = await studio.render(\n  "${t.id}",\n  ${JSON.stringify(data, null, 2).replaceAll("\n", "\n  ")}\n);`;
     cards.push(`<article id="${t.id}"><small>${esc(t.id)}</small><h2><a href="#${t.id}">${esc(t.name)}</a></h2><p>${esc(t.description)}</p><p><strong>Subject</strong> · ${esc(subject)}</p>
 <details><summary>Preview email</summary><iframe loading="lazy" title="${esc(t.name)} preview" sandbox="" srcdoc="${esc(html)}"></iframe></details>
 <details><summary>Render in Node.js</summary><pre><code>${esc(code)}</code></pre></details></article>`);

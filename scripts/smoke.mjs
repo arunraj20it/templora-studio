@@ -30,6 +30,10 @@ writeFileSync(
 writeFileSync(
   join(cwd, "consumer.ts"),
   `import {Templora} from '@arunraj.today/templora-core'
+import {renderEmail,createTransport} from '@arunraj.today/templora'
+const sample=await renderEmail({template:"otp-verification",variables:{otp:"004591"},typography:{fontFamily:"Georgia"}})
+const local=createTransport({streamTransport:true,buffer:true})
+await local.sendMail({from:'test@example.com',to:'test@example.com',...sample})
 import {templateSchema} from '@arunraj.today/templora-core/schema'
 import {templates,previewData} from '@arunraj.today/templora-templates'
 import {themes} from '@arunraj.today/templora-themes'

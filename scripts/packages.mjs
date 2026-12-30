@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-export const packages = ["themes", "templates", "core", "nodemailer"].map(
+export const packages = ["themes", "templates", "core", "nodemailer", "templora"].map(
   (name) => {
     const manifest = JSON.parse(
       readFileSync("packages/" + name + "/package.json", "utf8"),

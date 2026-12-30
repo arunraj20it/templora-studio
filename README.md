@@ -47,31 +47,37 @@ See the [advanced guide](docs/advanced.md) for AI providers, local Ollama timeou
 
 ## Render an email in Node.js
 
-Install the [Node.js SDK](https://www.npmjs.com/package/@arunraj.today/templora-core) to render emails in your application. The visual editor runs from this repository.
+Install [Templora on npm](https://www.npmjs.com/package/@arunraj.today/templora) for 234 templates, 18 themes, the renderer and Nodemailer. Use Node.js 22.13+ and save the example as `preview.mjs`.
 
 ```sh
-npm install @arunraj.today/templora-core
+npm install @arunraj.today/templora
 ```
-
-For SMTP delivery install the [Nodemailer adapter](https://www.npmjs.com/package/@arunraj.today/templora-nodemailer) and its peer dependency.
-
-```sh
-npm install @arunraj.today/templora-nodemailer nodemailer@11
-```
-
-The SDK includes the [template catalog](https://www.npmjs.com/package/@arunraj.today/templora-templates) and [themes](https://www.npmjs.com/package/@arunraj.today/templora-themes). Install those packages directly if you import their data.
-
-Run `pnpm example` from this workspace to generate an offline HTML gallery in `artifacts/preview/index.html` and a sample MIME message in `artifacts/preview/otp.eml`. No email is sent.
 
 ```js
-import { Templora } from "@arunraj.today/templora-core";
-const studio = new Templora();
-const { subject, html, text } = await studio.render(
-  "otp-verification",
-  { name: "Arun", otp: "082913", expiresIn: "5 minutes" },
-  { theme: "harbor" },
-);
+import { writeFile } from "node:fs/promises";
+import { renderEmail } from "@arunraj.today/templora";
+
+const email = await renderEmail({
+  template: "otp-verification",
+  variables: { name: "Ava", otp: "004591", expiresIn: "5 minutes" },
+  brand: { companyName: "Ember Labs" },
+  colors: { primary: "#AC241A", secondary: "#571318", background: "#FFF2CC" },
+  typography: { fontFamily: "Georgia", headingSize: 32 },
+  styles: {
+    header: { color: "#AC241A" },
+    otp: { background: "#FFD34D", color: "#571318", radius: 12 },
+  },
+});
+
+await writeFile("preview.html", email.html);
+console.log(email.subject, email.text);
 ```
+
+Run `node preview.mjs` and open `preview.html`. No SMTP credentials are needed.
+
+![Default and branded verification emails rendered from the same template](docs/brand/sdk-themes.png)
+
+[Browse all template IDs and variables](docs/template-catalog.md) · [Reuse brand settings and test delivery](packages/templora/README.md)
 
 | Template ID                           | Required fields          | Helper                     |
 | ------------------------------------- | ------------------------ | -------------------------- |
@@ -84,6 +90,8 @@ const { subject, html, text } = await studio.render(
 Name is optional and defaults to “there”. Expiry defaults to 5 minutes for OTP and 30 minutes for resets. These values describe validity. Your application must enforce expiration and generate the real codes and links. Pass URLs from trusted domains. The renderer checks HTTPS syntax, not domain ownership.
 
 ## Examples and packages
+
+The [all-in-one SDK](packages/templora/README.md) includes the following modules. Install them separately only when you want their individual APIs.
 
 - [Core](packages/core/README.md) validates JSON templates and renders MJML through MRML with plain-text alternatives.
 - [Themes](packages/themes/README.md) includes 18 palettes with customizable brand colors and typography.
@@ -104,7 +112,7 @@ pnpm smoke
 pnpm release:dry
 ```
 
-Packaging runs build, lint, tests and example generation before packing all four packages into artifacts. The smoke test installs those local archives into a temporary project with local dependency overrides, compiles a strict TypeScript consumer, and creates MIME offline. Dependency installation can access npm. The dry run uses the existing archives. See [release notes and current blockers](docs/release.md).
+Packaging runs build, lint, tests and example generation before packing all five packages into artifacts. The smoke test installs those local archives into a temporary project with local dependency overrides, compiles a strict TypeScript consumer, and creates MIME offline. Dependency installation can access npm. The dry run uses the existing archives. See [release notes and current blockers](docs/release.md).
 
 ## Find a template
 

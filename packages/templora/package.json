@@ -1,0 +1,62 @@
+{
+  "name": "@arunraj.today/templora",
+  "description": "One Node.js SDK for 234 transactional email templates. Set colors, fonts and variables, render HTML and plain text, or send with Nodemailer.",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "@arunraj.today/templora-core": "workspace:^",
+    "@arunraj.today/templora-templates": "workspace:^",
+    "@arunraj.today/templora-themes": "workspace:^",
+    "@arunraj.today/templora-nodemailer": "workspace:^",
+    "nodemailer": "^11.1.0",
+    "zod": "^4"
+  },
+  "funding": "https://buymeacoffee.com/arunraj.today",
+  "license": "MIT",
+  "keywords": [
+    "templora",
+    "transactional-email",
+    "html-email",
+    "typescript",
+    "nodejs",
+    "mjml",
+    "email-renderer",
+    "json-schema",
+    "email-templates",
+    "responsive-email",
+    "nodemailer",
+    "otp",
+    "smtp",
+    "email-design",
+    "email-verification"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arunraj20it/templora-studio.git",
+    "directory": "packages/templora"
+  },
+  "homepage": "https://github.com/arunraj20it/templora-studio/tree/main/packages/templora#readme",
+  "bugs": {
+    "url": "https://github.com/arunraj20it/templora-studio/issues"
+  }
+}
